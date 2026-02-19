@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALGORHYTHM 2K26 • Event Rule Book</title>
+
+  <!-- Tech / Futuristic Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Canvas for particle / tech background -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Spotlight overlay driven by cursor -->
+  <div class="spotlight-overlay"></div>
+
+  <header class="site-header">
+    <div class="logo-mark">
+      <span class="logo-accent">A</span>
+      <span class="logo-text">LGORHYTHM</span>
+    </div>
+    <nav class="site-nav">
+      <a href="#hero" class="nav-link">Home</a>
+      <a href="#events" class="nav-link">Events</a>
+      <a href="#rules" class="nav-link">Rules</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <p class="hero-tagline">Inter-College Technical Fest</p>
+        <h1 class="hero-title">
+          <span class="hero-main">ALGORHYTHM</span>
+          <span class="hero-year">2K26</span>
+        </h1>
+        <p class="hero-subtitle">Where Code Meets Torque</p>
+        <div class="hero-meta">
+          <span class="meta-pill">Automobile • Tech • Innovation</span>
+          <span class="meta-pill">Rule Book • Event Guide</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="car-outline">
+          <div class="car-body"></div>
+          <div class="car-glow car-glow--blue"></div>
+          <div class="car-glow car-glow--orange"></div>
+        </div>
+        <div class="hero-stats-card glass-panel">
+          <h2>Event Matrix</h2>
+          <ul>
+            <li><span>Technical Events</span><span>5</span></li>
+            <li><span>Non-Technical Events</span><span>3</span></li>
+            <li><span>Max Team Size</span><span>8</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVENTS SECTION -->
+    <section id="events" class="events-section">
+      <header class="section-header">
+        <p class="eyebrow">Event Rule Book</p>
+        <h2>Events & Regulations</h2>
+        <p class="section-subtitle">
+          Explore the premium line-up of technical and non-technical events designed to challenge both your code and your character.
+        </p>
+      </header>
+
+      <div class="events-grid-wrapper">
+        <!-- TECHNICAL EVENTS -->
+        <section class="event-category-block">
+          <div class="category-header">
+            <h3>Technical Events</h3>
+            <p>Team size for all technical events: <strong>2 members</strong></p>
+          </div>
+          <div class="events-grid">
+            <article
+              class="event-card glass-card"
+              data-event-name="Throttle Think"
+              data-event-category="Technical Event"
+              data-team-size="Team of 2 members"
+            >
+              <div class="event-badge event-badge--tech">Tech</div>
+              <h4 class="event-title">Throttle Think</h4>
+              <p class="event-tagline">High-octane technical quiz engineered for sharp minds.</p>
+              <div class="event-meta-row">
+                <span class="chip chip--blue">Technical Quiz</span>
+                <span class="chip chip--size">2 members</span>
+              </div>
+              <button class="rules-btn" type="button">View Rules</button>
+            </article>
+
+            <article
+              class="event-card glass-card"
+              data-event-name="Code Clutch"
+              data-event-category="Technical Event"
+              data-team-size="Team of 2 members"
+            >
+              <div class="event-badge event-badge--tech">Tech</div>
+              <h4 class="event-title">Code Clutch</h4>
+              <p class="event-tagline">Critical debugging sprints where precision meets speed.</p>
+              <div class="event-meta-row">
+                <span class="chip chip--blue">Debugging</span>
+                <span class="chip chip--size">2 members</span>
+              </div>
+              <button class="rules-btn" type="button">View Rules</button>
+            </article>
+
+            <article
+              class="event-card glass-card"
+              data-event-name="Piston Page"
+              data-event-category="Technical Event"
+              data-team-size="Team of 2 members"
+            >
+              <div class="event-badge event-badge--tech">Tech</div>
+              <h4 class="event-title">Piston Page</h4>
+              <p class="event-tagline">Design performance-driven web experiences with aesthetic precision.</p>
+              <div class="event-meta-row">
+                <span class="chip chip--blue">Web Page Designing</span>
+                <span class="chip chip--size">2 members</span>
+              </div>
+              <button class="rules-btn" type="button">View Rules</button>
+            </article>
+
+            <article
+              class="event-card glass-card"
+              data-event-name="Speed Sync"
+              data-event-category="Technical Event"
+              data-team-size="Team of 2 members"
+            >
+              <div class="event-badge event-badge--tech">Tech</div>
+              <h4 class="event-title">Speed Sync</h4>
+              <p class="event-tagline">Fast-paced technical connections that test logic under pressure.</p>
+              <div class="event-meta-row">
+                <span class="chip chip--blue">Technical Connection</span>
+                <span class="chip chip--size">2 members</span>
+              </div>
+              <button class="rules-btn" type="button">View Rules</button>
+            </article>
+
+            <article
+              class="event-card glass-card"
+              data-event-name="Stage Spark"
+              data-event-category="Technical Event"
+              data-team-size="Team of 2 members"
+            >
+              <div class="event-badge event-badge--tech">Tech</div>
+              <h4 class="event-title">Stage Spark</h4>
+              <p class="event-tagline">Impactful PPT presentations that fuse engineering with storytelling.</p>
+              <div class="event-meta-row">
+                <span class="chip chip--blue">PPT</span>
+                <span class="chip chip--size">2 members</span>
+              </div>
+              <button class="rules-btn" type="button">View Rules</button>
+            </article>
+          </div>
+        </section>
+
+        <!-- NON-TECHNICAL EVENTS -->
+        <section class="event-category-block">
+          <div class="category-header">
+            <h3>Non-Technical Events</h3>
+            <p>Polish your persona, strategy, spontaneity and teamwork off the console.</p>
+          </div>
+          <div class="events-grid">
+            <article
+              class="event-card glass-card"
+              data-event-name="Corporate Walk"
+              data-event-category="Non-Technical Event"
+              data-team-size="Team size: up to 8 members"
+            >
+              <div class="event-badge event-badge--nontech">Non-Tech</div>
+              <h4 class="event-title">Corporate Walk</h4>
+              <p class="event-tagline">Boardroom-ready runway with corporate attitude and synergy.</p>
+              <div class="event-meta-row">
+                <span class="chip chip--orange">Corporate Walk</span>
+                <span class="chip chip--size">Up to 8</span>
+              </div>
+              <button class="rules-btn" type="button">View Rules</button>
+            </article>
+
+            <article
+              class="event-card glass-card"
+              data-event-name="Treasure Hunt"
+              data-event-category="Non-Technical Event"
+              data-team-size="Team size: up to 4 members"
+            >
+              <div class="event-badge event-badge--nontech">Non-Tech</div>
+              <h4 class="event-title">Treasure Hunt</h4>
+              <p class="event-tagline">Strategic campus chase powered by clues and collaboration.</p>
+              <div class="event-meta-row">
+                <span class="chip chip--orange">Treasure Hunt</span>
+                <span class="chip chip--size">Up to 4</span>
+              </div>
+              <button class="rules-btn" type="button">View Rules</button>
+            </article>
+
+            <article
+              class="event-card glass-card"
+              data-event-name="Just a Minute"
+              data-event-category="Non-Technical Event"
+              data-team-size="Individual participation (team size: 1)"
+            >
+              <div class="event-badge event-badge--nontech">Non-Tech</div>
+              <h4 class="event-title">Just a Minute</h4>
+              <p class="event-tagline">One minute of spotlight to test clarity, wit and control.</p>
+              <div class="event-meta-row">
+                <span class="chip chip--orange">JAM</span>
+                <span class="chip chip--size">Solo</span>
+              </div>
+              <button class="rules-btn" type="button">View Rules</button>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- GLOBAL RULES SECTION -->
+    <section id="rules" class="rules-section">
+      <header class="section-header">
+        <p class="eyebrow">Standard Guidelines</p>
+        <h2>Core Event Rules</h2>
+        <p class="section-subtitle">
+          The following regulations apply to every event in ALGORHYTHM 2K26 unless explicitly stated otherwise by the coordinators.
+        </p>
+      </header>
+      <div class="rules-panel glass-panel">
+        <ol class="rules-list">
+          <li>Participants must report to their respective venues on time as per the schedule communicated.</li>
+          <li>The decision of the judges and event coordinators will be final and binding in all matters.</li>
+          <li>Any form of malpractice, plagiarism, or unfair advantage will lead to immediate disqualification.</li>
+          <li>Participants are expected to maintain decorum and follow all instructions issued by the coordinators.</li>
+          <li>Team size must strictly adhere to the limits specified for each event without exception.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <span class="footer-brand">ALGORHYTHM 2K26</span>
+      <span class="footer-tag">Where Code Meets Torque</span>
+    </div>
+    <p class="footer-note">
+      Designed for an immersive inter-college technical fest experience.
+    </p>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal-backdrop" data-modal-backdrop>
+    <div class="modal-dialog glass-panel" data-modal-dialog>
+      <button class="modal-close" type="button" data-modal-close>&times;</button>
+      <p class="modal-eyebrow">Event Details</p>
+      <h3 class="modal-title" data-modal-event-name>Event Name</h3>
+      <div class="modal-meta">
+        <span class="chip chip--blue" data-modal-category>Category</span>
+        <span class="chip chip--size" data-modal-team-size>Team size</span>
+      </div>
+      <div class="modal-rules-wrapper">
+        <h4>Rules & Regulations</h4>
+        <ol class="modal-rules-list" data-modal-rules>
+          <!-- Filled dynamically -->
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
